@@ -1,0 +1,24 @@
+import time
+message1 ="initialising...." 
+print()
+for char in message1:
+
+  print(char,end="",flush=True)
+  time.sleep(0.51)
+  message2 ="starting...." 
+
+print()
+for char in message2:
+
+  print(char,end="",flush=True)
+  time.sleep(0.51)
+  message3 ="."*30 
+for char in message3:
+
+  print(char,end="",flush=True)
+  time.sleep(0.15)
+
+base =float(input("\nenter the base : "))
+height=float(input("\nenter the height : "))
+area = 0.5*base*height
+print("Area : ",area)
