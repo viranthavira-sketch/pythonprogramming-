@@ -1,0 +1,14 @@
+# square root of a number without using math module 
+num = float(input("ENTER THE NUMBER : " ))
+sr = num**(1/2)
+print(f"\nSQUARE ROOT OF THE NUMBER : {sr} ")
+
+
+
+
+
+# <=== with using math module ====>
+import math 
+num =float(input("ENTER THE NUMBER :"))
+sr = math.sqrt (num)
+print(f"\nSQUARE ROOT OF THE NUMBER : {sr} ")
