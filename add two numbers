@@ -1,0 +1,5 @@
+#python program to add two numbers
+num1= float(input("ENTER FIRST NUMBER :" ))
+num2= float(input("ENTER SECOND NUMBER :" ))
+sum = num1+num2
+print(f" SUM OF BOTH NUMBERS : {sum}\n")
