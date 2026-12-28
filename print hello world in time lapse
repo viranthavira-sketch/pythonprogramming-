@@ -1,0 +1,9 @@
+import time
+message = " hello world,  i am python beginner"
+for char in message :
+  print(char ,end="",flush=True)
+  time.sleep(0.15)
+
+
+    
+print("\n how it was")
