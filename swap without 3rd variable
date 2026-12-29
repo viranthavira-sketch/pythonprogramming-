@@ -1,4 +1,5 @@
-# SWAPPING TWO NUMBERS USING 3RD VARIABLE
+#            <******** APRROACH 1 *********>
+# SWAPPING TWO NUMBERS WITHOUT USING 3RD VARIABLE
 print(" ENTER TWO NUMBERS WANT TO SWAP ")
 num1=float(input("\nENTER THE FIRST NUMBER : "))
 num2=float(input("\nENTER THE SECOND NUMBER : "))
@@ -12,3 +13,20 @@ num1=num1-num2
 print("/nAFTER SWAPPING")
 print("\nnum1",num1)
 print("\nnum2",num2)
+
+
+    <******** APRROACH 2 *********>
+# SWAPPING TWO NUMBERS WITHOUT  USING 3RD VARIABLE
+print(" ENTER TWO NUMBERS WANT TO SWAP ")
+num1=float(input("\nENTER THE FIRST NUMBER : "))
+num2=float(input("\nENTER THE SECOND NUMBER : "))
+print("\nnum1 :",num1)
+print("\nnum2 : ",num2)
+
+#  ******** LOGIC ********
+(num1,num2)=(num2,num1)
+
+print("\nAFTER SWAPPING")
+print("\nnum1",num1)
+print("\nnum2",num2)
+    
