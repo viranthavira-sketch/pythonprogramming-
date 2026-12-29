@@ -1,0 +1,7 @@
+x=float(input("ENTER THE NUMBER : "))
+if x>0 :
+  print("\nGIVEN NUMBER IS POSITIVE : ", x)
+if x<0 : 
+  print("\nGIVEN NUMBER IS NEGATIVE : ",x)
+if x==0 :
+  print("\nGIVEN NUMBER IS NON NEGATIVE : ",x)
