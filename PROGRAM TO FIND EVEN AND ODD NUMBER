@@ -1,0 +1,6 @@
+# PROGRAM TO FIND EVEN AND ODD NUMBER 
+x = float(input("ENTER THE NUMBER :"))
+if x%2==0:
+  print(" X IS EVEN ")
+else:
+  print(" X IS ODD ") 
