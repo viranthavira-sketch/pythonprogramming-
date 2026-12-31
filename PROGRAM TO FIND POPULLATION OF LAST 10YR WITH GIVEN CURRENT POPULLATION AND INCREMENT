@@ -1,0 +1,10 @@
+#PROGRAM TO FIND POPULLATION OF LAST 10YR WITH GIVEN CURRENT POPULLATION AND INCREMENT 
+cur_pop=int(input("ENTER CURRENT YEAR POPULLATION : "))
+inc=int(input("ENTER PERCENTAGE OF INCREMENT IN POPULLATION :")) 
+print("⬇️"*30)
+for i in range(10,0,-1):
+  print(i,"TH YAER POPULLATION ",cur_pop)
+  cur_pop=cur_pop-cur_pop*0.1
+  
+
+  
