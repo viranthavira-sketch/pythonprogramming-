@@ -4,7 +4,7 @@ inc=int(input("ENTER PERCENTAGE OF INCREMENT IN POPULLATION :"))
 print("⬇️"*30)
 for i in range(10,0,-1):
   print(i,"TH YAER POPULLATION ",cur_pop)
-  cur_pop=cur_pop-cur_pop*0.1
+  cur_pop=cur_pop/1.1
   
 
   
